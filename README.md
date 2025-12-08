@@ -1,97 +1,93 @@
 # Final Artificial Intelligence Project
 
-This repository contains my Artificial Intelligence final project.
+# 🚖 Optimizing Taxi Services with Predictive Analysis
 
+This project builds an end-to-end machine learning workflow to predict **taxi trip duration** using real trip data.  
+It includes data cleaning, preprocessing, feature engineering, model training, evaluation, and saving the pipeline.
 
-📝 Taxi Trip Duration Prediction
+---
 
-This project builds a complete machine learning workflow to predict taxi trip duration using real trip data.
-The notebook includes data cleaning, preprocessing, feature engineering, model training, evaluation, and saving the pipeline for future use.
+## 📌 Project Overview
 
-📌 Project Overview
+The main steps performed in this project are:
 
-Performed data cleaning to remove missing values and incorrect entries
+- Performed data cleaning and handled missing values  
+- Engineered key features:
+  - Pickup hour  
+  - Day of week  
+  - Trip distance  
+- Applied preprocessing using:
+  - **StandardScaler** for numerical features  
+  - **One-Hot Encoding** for categorical features  
+- Trained multiple machine learning models to predict trip duration  
+- Evaluated models using **RMSE**, **MAE**, and **R²**  
+- Saved the preprocessing pipeline using **joblib**
 
-Engineered important features such as:
+---
 
-Pickup hour
+## 📂 Repository Structure
 
-Day of week
-
-Trip distance
-
-Applied preprocessing steps using:
-
-StandardScaler for numerical features
-
-One-Hot Encoding for categorical features
-
-Trained machine learning models to predict trip duration
-
-Evaluated models using RMSE, MAE, and R²
-
-Saved the fitted preprocessing pipeline using joblib
-
-📂 Repository Structure
+Optimizing-Taxi-Services-with-Predictive-Analysis/
+│
 ├── notebooks/
-│   └── final_notebook.ipynb
+│ └── final_notebook.ipynb
+│
 ├── models/
-│   └── preprocessor.pkl
-│   └── model.pkl
-├── data/ (not included in repo)
+│ └── preprocessor.pkl
+│
+├── reports/
+│ ├── Final-Project-Technical-Report.docx
+│ ├── Optimizing Taxi Services with Predictive Analysis.pdf
+│ └── final_project_presentation.pptx
+│
 ├── requirements.txt
-└── README.md
-
-🛠️ Technologies Used
-
-Python
-
-Pandas
-
-NumPy
-
-Scikit-learn
-
-XGBoost (optional)
-
-Matplotlib / Seaborn
-
-Joblib
-
-Jupyter Notebook
-
-▶️ How to Run the Notebook
-
-Install dependencies:
-
-pip install -r requirements.txt
+├── README.md
+└── .gitignore
 
 
-Open the notebook:
+> **Note:** `data/` folder is excluded from the repo due to large files.
 
-jupyter notebook notebooks/final_notebook.ipynb
+---
+
+## 🛠️ Technologies Used
+
+- Python  
+- Pandas  
+- NumPy  
+- Scikit-learn  
+- Matplotlib  
+- Seaborn  
+- Joblib  
+- Jupyter Notebook  
+
+---
+
+## ▶️ How to Run the Project
+
+1. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
 
 
-Run all cells to reproduce the full workflow.
 
 📊 Results Summary
 
-Update this section with your values:
+Trained model performance metrics (update once finalized):
 
-RMSE: ______
+RMSE: value
 
-MAE: ______
+MAE: value
 
-R² Score: ______
+R² Score: value
 
-Preprocessor and model are saved in the models/ folder.
+The preprocessing pipeline is saved in the models/ folder.
 
 🚀 Future Improvements
 
-Hyperparameter tuning
+Add hyperparameter tuning
 
-Add additional features (weather, traffic, Holidays)
+Integrate weather/traffic datasets
 
-Build a prediction web app (Streamlit/Flask)
+Deploy using Streamlit or Flask
 
-Automate the entire pipeline
+Automate pipeline for continuous updates
