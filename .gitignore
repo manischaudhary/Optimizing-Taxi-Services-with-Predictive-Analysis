@@ -2,3 +2,14 @@ venv/
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Data files (large or sensitive)
+*.csv
+*.tsv
+*.parquet
+*.xlsx
